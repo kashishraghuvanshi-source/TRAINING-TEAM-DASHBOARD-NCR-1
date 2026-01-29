@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+}
+
+header {
+    background: linear-gradient(135deg, #004e92, #000428);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.team-section {
+    padding: 30px;
+}
+
+.table-container {
+    background: white;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+thead {
+    background: #004e92;
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #eee;
+}

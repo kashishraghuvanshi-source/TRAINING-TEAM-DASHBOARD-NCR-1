@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Training Team – NCR 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Training Team – NCR 1</h1>
+    <p>Training Dashboard</p>
+</header>
+
+<section class="team-section">
+    <h2>👥 Training Team Members</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Employee Name</th>
+                    <th>E-Code</th>
+                    <th>Designation</th>
+                    <th>Mobile Number</th>
+                    <th>Email ID</th>
+                    <th>Stores Allocated</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Kashish Raghuvanshi</td>
+                    <td>80273</td>
+                    <td>Executive Trainer</td>
+                    <td>7409050905</td>
+                    <td>kashish.raghuvanshi@bigbasket.com</td>
+                    <td>SEC-10A, SEC-33, SEC-27</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<footer>
+    <p>© Training Team – NCR 1</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
